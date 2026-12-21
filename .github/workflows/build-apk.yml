@@ -52,7 +52,7 @@ jobs:
       - name: Build Debug APK
         working-directory: ${{ github.event.inputs.working_dir || '.' }}
         env:
-          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8"
+          GRADLE_OPTS: "-Dorg.gradle.jvmargs=-Xmx3072m -Dfile.encoding=UTF-8"
         run: |
           if [ -f "./gradlew" ] && [ -f "./gradle/wrapper/gradle-wrapper.jar" ]; then
             echo "Menggunakan Gradle Wrapper (./gradlew)"
