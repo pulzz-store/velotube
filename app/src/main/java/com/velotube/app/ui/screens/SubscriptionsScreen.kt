@@ -31,8 +31,7 @@ fun SubscriptionsScreen(subscriptions: List<SubscriptionEntity>) {
     if (subscriptions.isEmpty()) {
         Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Text(
-                text = "Belum ada channel yang diikuti.
-Tekan 'Ikuti' di halaman player (tersimpan lokal).",
+                text = "Belum ada channel yang diikuti.\nTekan 'Ikuti' di halaman player (tersimpan lokal).",
                 color = TextSecondary,
                 fontSize = 14.sp
             )
