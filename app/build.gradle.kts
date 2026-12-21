@@ -111,5 +111,5 @@ dependencies {
     ksp("androidx.room:room-compiler:$roomVersion")
 
     // Coroutines
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+    implementation("com.github.teamnewpipe:NewPipeExtractor:v0.26.4")
 }
