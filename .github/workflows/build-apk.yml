@@ -44,7 +44,7 @@ jobs:
           fi
           echo "Using Android SDK at: $SDK_DIR"
 
-      - name: Setup Gradle
+      - name: Setup Gradle 8.10.2
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.10.2"
