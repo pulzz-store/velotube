@@ -44,10 +44,10 @@ jobs:
           fi
           echo "Using Android SDK at: $SDK_DIR"
 
-      - name: Setup Gradle 8.7
+      - name: Setup Gradle 8.9.
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "8.7"
+          gradle-version: "8.9."
 
       - name: Build Debug APK
         working-directory: ${{ github.event.inputs.working_dir || '.' }}
@@ -59,7 +59,7 @@ jobs:
             chmod +x ./gradlew
             ./gradlew assembleDebug --no-daemon --stacktrace
           else
-            echo "Gradle wrapper JAR tidak ada, fallback ke Gradle 8.7"
+            echo "Gradle wrapper JAR tidak ada, fallback ke Gradle 8.9."
             gradle assembleDebug --no-daemon --stacktrace
           fi
 
