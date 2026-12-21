@@ -44,10 +44,10 @@ jobs:
           fi
           echo "Using Android SDK at: $SDK_DIR"
 
-      - name: Setup Gradle 8.9.
+      - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "8.9."
+          gradle-version: "8.10.2"
 
       - name: Build Debug APK
         working-directory: ${{ github.event.inputs.working_dir || '.' }}
